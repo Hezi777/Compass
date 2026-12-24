@@ -1,11 +1,19 @@
 <p align="center">
-  <img src="src/assets/logo.png" width="96" alt="Compass logo">
+  <img src="src/assets/logo.png" width="128" alt="Compass logo">
 </p>
 
 <h1 align="center">Compass</h1>
 
 <p align="center">
   A delivery dashboard for engineering managers, from work items to retrospectives.
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/React_18-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React 18">
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript">
+  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite">
+  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS">
+  <img src="https://img.shields.io/badge/Qlik_Sense-009848?style=for-the-badge&logo=qlik&logoColor=white" alt="Qlik Sense">
 </p>
 
 <p align="center">
@@ -59,4 +67,11 @@ The modeling behind the charts is in [`spec/`](spec/): the [schema and measures]
 
 ## Tech stack
 
-React 18, TypeScript, Vite 5, React Router, Recharts, Tailwind CSS 3. The original used Qlik Sense, PostgreSQL and Trino.
+| Layer | Technology |
+|---|---|
+| Framework | React 18, TypeScript |
+| Build | Vite 5 |
+| Routing | React Router 6 |
+| Charts | Recharts |
+| Styling | Tailwind CSS 3 |
+| Original version | Qlik Sense, PostgreSQL, Trino |
